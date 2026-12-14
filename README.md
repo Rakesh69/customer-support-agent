@@ -80,7 +80,7 @@ Primary RAG framework for this project: **LangChain**.
 ## Suggested folder structure
 
 ```
-rag-04-customer-support-agent/
+customer-support-agent/
 ├── frontend/                # Next.js app
 │   ├── app/
 │   ├── components/
@@ -119,8 +119,8 @@ rag-04-customer-support-agent/
 
 ```bash
 # 1. Clone
-git clone https://github.com/Rakesh69/rag-04-customer-support-agent.git
-cd rag-04-customer-support-agent
+git clone https://github.com/Rakesh69/customer-support-agent.git
+cd customer-support-agent
 
 # 2. Configure environment
 cp .env.example .env     # add OPENAI_API_KEY, GEMINI_API_KEY, DATABASE_URL, AUTH_SECRET
@@ -162,17 +162,17 @@ docker compose up --build
 
 | # | Project | Level | Estimated time | Link |
 | --- | --- | --- | --- | --- |
-| 1 | AI PDF Chat Application | Beginner | 4–5 days | [repo](https://github.com/Rakesh69/rag-01-pdf-chat) |
-| 2 | AI Knowledge Base & Documentation Assistant | Beginner | 4–5 days | [repo](https://github.com/Rakesh69/rag-02-knowledge-base-assistant) |
-| 3 | AI Website Chatbot Using RAG | Beginner | 5–6 days | [repo](https://github.com/Rakesh69/rag-03-website-chatbot) |
-| 4 | **AI Customer Support Agent Using RAG** | Intermediate | 7–10 days | [repo](https://github.com/Rakesh69/rag-04-customer-support-agent) |
-| 5 | AI SQL Database Assistant Using RAG | Intermediate | 7–8 days | [repo](https://github.com/Rakesh69/rag-05-sql-database-assistant) |
-| 6 | AI Research Paper Assistant | Intermediate | 7–10 days | [repo](https://github.com/Rakesh69/rag-06-research-paper-assistant) |
-| 7 | Multi-Tenant Enterprise RAG Platform | Advanced | 10–14 days | [repo](https://github.com/Rakesh69/rag-07-multi-tenant-enterprise-platform) |
-| 8 | Agentic RAG Research Assistant | Advanced | 10–14 days | [repo](https://github.com/Rakesh69/rag-08-agentic-research-assistant) |
-| 9 | Advanced RAG Evaluation & Optimization Platform | Advanced | 7–10 days | [repo](https://github.com/Rakesh69/rag-09-evaluation-optimization-platform) |
-| 10 | Enterprise Multimodal RAG Platform | Expert | 15–20 days | [repo](https://github.com/Rakesh69/rag-10-multimodal-enterprise-platform) |
+| 1 | AI PDF Chat Application | Beginner | 4–5 days | [repo](https://github.com/Rakesh69/pdf-chat) |
+| 2 | AI Knowledge Base & Documentation Assistant | Beginner | 4–5 days | [repo](https://github.com/Rakesh69/knowledge-base-assistant) |
+| 3 | AI Website Chatbot Using RAG | Beginner | 5–6 days | [repo](https://github.com/Rakesh69/website-chatbot) |
+| 4 | **AI Customer Support Agent Using RAG** | Intermediate | 7–10 days | [repo](https://github.com/Rakesh69/customer-support-agent) |
+| 5 | AI SQL Database Assistant Using RAG | Intermediate | 7–8 days | [repo](https://github.com/Rakesh69/sql-database-assistant) |
+| 6 | AI Research Paper Assistant | Intermediate | 7–10 days | [repo](https://github.com/Rakesh69/research-paper-assistant) |
+| 7 | Multi-Tenant Enterprise RAG Platform | Advanced | 10–14 days | [repo](https://github.com/Rakesh69/multi-tenant-enterprise-platform) |
+| 8 | Agentic RAG Research Assistant | Advanced | 10–14 days | [repo](https://github.com/Rakesh69/agentic-research-assistant) |
+| 9 | Advanced RAG Evaluation & Optimization Platform | Advanced | 7–10 days | [repo](https://github.com/Rakesh69/rag-evaluation-optimization-platform) |
+| 10 | Enterprise Multimodal RAG Platform | Expert | 15–20 days | [repo](https://github.com/Rakesh69/multimodal-enterprise-platform) |
 
 **Total estimated duration:** 76–102 days at ~2–3 hours/day.
 
-⬅️ Previous: [03. AI Website Chatbot Using RAG](https://github.com/Rakesh69/rag-03-website-chatbot)  |  Next: [05. AI SQL Database Assistant Using RAG](https://github.com/Rakesh69/rag-05-sql-database-assistant) ➡️
+⬅️ Previous: [03. AI Website Chatbot Using RAG](https://github.com/Rakesh69/website-chatbot)  |  Next: [05. AI SQL Database Assistant Using RAG](https://github.com/Rakesh69/sql-database-assistant) ➡️
